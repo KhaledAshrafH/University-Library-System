@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="University Library System cover" width="100%" />
+<img src="assets/Books-Store-cover-rounded.png" alt="University Library System cover" width="100%" />
 
 # University Library System
 
